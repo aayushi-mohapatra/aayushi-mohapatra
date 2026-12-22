@@ -1,54 +1,282 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Aayushi</h1>
+<div align="center">
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<!---->
 
-## 📌 About Me
-- 💡 <em> Cybersecurity Explorer • UI/UX Enthusiast.</em>
+<br/>
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aayushi-mohapatra"><img src="https://www.gitskins.com/api/section/stats?username=aayushi-mohapatra&theme=github-dark&mode=dark" alt="aayushi-mohapatra's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=aayushi-mohapatra&theme=nightowl&hide_border=true&cache_seconds=86400" alt="aayushi-mohapatra's GitHub Streak" width="49%" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+aayushi-mohapatra+%F0%9F%91%8B" width="100%" alt="Animated introduction with four rotating messages" />
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=aayushi-mohapatra&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=aayushi-mohapatra&theme=github-dark&mode=dark" alt="Aayushi's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=aayushi-mohapatra&theme=github-dark&mode=dark" alt="aayushi-mohapatra's Activity Graph" />
-</p>
+<br/>
 
-## 🛠️ Languages & Tools
+<a href="https://x.com/your-handle"><img src="https://img.shields.io/badge/X-07050C?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://github.com/aayushi-mohapatra"><img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://heyyappa.com"><img src="https://img.shields.io/badge/Yappa-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa" /></a>
+<a href="https://junohauz.xyz"><img src="https://img.shields.io/badge/Junohauz-07050C?style=for-the-badge&logoColor=white" alt="Junohauz" /></a>
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> </p>
+<br/><br/>
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> </p>
+<img src="https://komarev.com/ghpvc/?username=aayushi-mohapatra&label=PROFILE+VIEWS&color=C59BFF&style=flat-square" alt="Profile views" />
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+</div>
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> </p>
+---
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+## 01. whoami
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/aayushi-mohapatra-96a8b7398 " target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="aayushimohapatra.1008@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+```typescript
+const Aayushi = {
+  github: "@aayushi-mohapatra",
+  role: "✏️ your role",
+  aka: "Mewtwo, Tech Angel, Famous Baddie, Emily",
+  currently: "✏️ your currently",
+  interests: [
+    "Consumer Technology",
+    "AI & Creative Technology",
+    "3D Wearable Fashion",
+    "Onchain Products",
+    "Neurotechnology"
+  ],
+  languages: ["TypeScript", "JavaScript", "Move", "ATC Radio English"],
+  philosophy: "Make useful things, then make them fun and fundable."
+};
+```
+
+<em>✏️ A sentence about you and what you do.</em>
+
+<em>✏️ A sentence about you and what you do.</em>
+
+<em>✏️ A sentence about you and what you do.</em>
+
+> nobody owns a fox.
+
+---
+
+## 02. tech & tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,bash,git,github,vscode&perline=8&theme=dark" alt="Development tools" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/TypeScript-07050C?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-A66CCD?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Move-C59BFF?style=flat-square&logoColor=07050C" alt="Move" />
+<img src="https://img.shields.io/badge/HTML-07050C?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-A66CCD?style=flat-square&logo=css&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/Shell-C59BFF?style=flat-square&logo=gnubash&logoColor=07050C" alt="Shell" />
+<img src="https://img.shields.io/badge/SQL-07050C?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+
+<br/><br/>
+
+<em>✏️ The tools you reach for, in a sentence.</em>
+
+</div>
+
+---
+
+## 03. things i've built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### claude-cursor-tips-for-creatives
+
+<em>✏️ Say this in your own words.</em>
+
+No terminal required.
+
+<em>✏️ Say this in your own words.</em>
+
+<a href="https://github.com/aayushi-mohapatra?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### token-slayer
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<a href="https://github.com/aayushi-mohapatra?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### qonnek
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<a href="https://github.com/aayushi-mohapatra?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### STTH-buildathon
+
+<em>✏️ What you built and why it matters.</em>
+
+<em>✏️ What you built and why it matters.</em>
+
+<em>✏️ What you built and why it matters.</em>
+
+<a href="https://github.com/aayushi-mohapatra?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b><em>✏️ What you built and why it matters.</em></b></summary>
+
+<br/>
+
+**willow**
+
+<em>✏️ What you built and why it matters.</em>
+
+[Explore repository](https://github.com/aayushi-mohapatra?tab=repositories)
+
+**Wal-site**
+
+<em>✏️ What you built and why it matters.</em>
+
+[Explore repository](https://github.com/aayushi-mohapatra?tab=repositories)
+
+</details>
+
+---
+
+## 04. currently building
+
+<div align="center">
+
+### YAPPA
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<img src="https://img.shields.io/badge/STATUS-BUILDING-A66CCD?style=for-the-badge&labelColor=07050C" alt="Building" />
+
+<br/><br/>
+
+<a href="https://heyyappa.com">
+<img src="https://img.shields.io/badge/MEET_YAPPA-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa website" />
+</a>
+
+</div>
+
+---
+
+## 05. github activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=aayushi-mohapatra&theme=github-dark&mode=dark" />
+  <img src="https://www.gitskins.com/api/section/stats?username=aayushi-mohapatra&theme=github-dark&mode=dark" width="49%" alt="Mewtu GitHub statistics" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=aayushi-mohapatra&theme=github-dark&mode=dark" />
+  <img src="https://www.gitskins.com/api/section/stack?username=aayushi-mohapatra&theme=github-dark&mode=dark" width="49%" alt="Most used languages" />
+</picture>
+
+<br/><br/>
+
+<h3>MEWTU CONTRIBUTION TRAIL</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=aayushi-mohapatra&theme=github-dark&mode=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=aayushi-mohapatra&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=aayushi-mohapatra&theme=github-dark&mode=dark" />
+  <img alt="Baddie GitHub contribution snake" src="https://www.gitskins.com/api/section/heatmap?username=aayushi-mohapatra&theme=github-dark&mode=dark" width="100%" />
 </picture>
 
-<div align="center">
-  <!---->
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=aayushi-mohapatra&theme=default&hide_border=true&background=FFF8EF&ring=743C91&fire=A66CCD&currStreakLabel=743C91&sideLabels=3D0F3F&dates=743C91" />
+  <img src="https://streak-stats.demolab.com?user=aayushi-mohapatra&theme=dark&hide_border=true&background=07050C&ring=C59BFF&fire=A66CCD&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" width="75%" alt="GitHub contribution streak" />
+</picture>
+
 </div>
+
+---
+
+## 06. beyond github
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<div align="center">
+
+<a href="https://heyyappa.com">
+<img src="https://img.shields.io/badge/YAPPA-07050C?style=for-the-badge" />
+</a>
+<a href="https://junohauz.xyz">
+<img src="https://img.shields.io/badge/JUNOHAUZ-A66CCD?style=for-the-badge" />
+</a>
+<a href="https://luma.com/user/mews">
+<img src="https://img.shields.io/badge/EVENTS-C59BFF?style=for-the-badge" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## 07. let's make something useful
+
+<em>✏️ Say this in your own words.</em>
+<em>✏️ Say this in your own words.</em>
+
+<br/>
+
+<!---->
+
+<br/>
+
+<a href="https://github.com/aayushi-mohapatra">GitHub</a> · <a href="https://x.com/your-handle">X</a>
+
+<br/><br/>
+
+<em>✏️ Say this in your own words.</em>
+
+<sub><em>✏️ Say this in your own words.</em> <!----> </sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="Footer" />
+
+</div>
+
+<p align="center"><sub>Aayushi · <a href="https://www.gitskins.com/readme-generator?template=community-not-your-average-readme-40hi">Not Your Average README</a> template by <a href="https://www.gitskins.com/creators/baddiecodes">@baddiecodes</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
